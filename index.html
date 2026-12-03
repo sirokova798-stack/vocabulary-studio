@@ -9821,6 +9821,129 @@ const NOV23_MILANA = { Milana: [
   ['to clarify / “Let me clarify something”', 'прояснить, уточнить / «Позвольте кое-что уточнить» — естественная фраза', 'Let me clarify something: the meeting starts at ten, not eleven.']
 ] };
 Object.keys(NOV23_MILANA).forEach(n => { NOV23_MILANA[n] = NOV23_MILANA[n].map(([word, translation, example]) => ({ word, translation, example, lesson: 'Latest Lesson' })); });
+// Katya: sports vocabulary arranged in selectable subtopics
+const NOV27_KATYA_SPORTS = { Katya: [
+  ['a referee', 'спортивный судья', 'The referee stopped the match when a player was injured.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['a coach', 'тренер', 'The coach showed the team how to improve their passing.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['a fan', 'болельщик; поклонник', 'He has been a football fan since he was a child.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['a spectator', 'зритель (спортивного или другого мероприятия)', 'Every spectator cheered when the race began.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['a spectator sport', 'зрелищный вид спорта', 'Basketball is a popular spectator sport.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['an amateur', 'любитель; непрофессионал', 'She plays tennis as an amateur, not as a professional.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to take up a sport', 'начать заниматься спортом', 'He took up boxing when he was sixteen.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to persuade somebody to do something', 'убедить кого-либо что-либо сделать', 'Her friends persuaded her to join the football team.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to cheer somebody on', 'подбадривать, поддерживать кого-либо', 'The crowd cheered the runners on.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to follow the rules', 'соблюдать правила', 'Players must follow the rules of the game.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to break the rules', 'нарушать правила', 'The referee warned him not to break the rules again.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['fair play', 'честная игра; соблюдение правил и уважение к соперникам', 'Fair play matters more than winning at any cost.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to compete at a national level', 'соревноваться на национальном уровне (также: at national level)', 'She hopes to compete at a national level next year.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to play professionally', 'играть профессионально', 'He dreamed of playing football professionally.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to retire as a player', 'завершить карьеру игрока', 'She retired as a player but stayed in the sport as a coach.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to be keen on something', 'увлекаться чем-либо; очень любить что-либо', 'He is keen on football and watches every match.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to be familiar with something', 'быть знакомым с чем-либо, хорошо знать что-либо', 'The coach is familiar with the team’s strengths and weaknesses.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to make a contribution to something', 'вносить вклад во что-либо', 'Every player made a contribution to the team’s success.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to be named after somebody / something', 'быть названным в честь кого-либо / чего-либо', 'The tournament is named after a famous former player.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to be disappointed', 'быть разочарованным', 'The fans were disappointed with the result.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to spend time and effort (on something / doing something)', 'тратить время и усилия (на что-либо / на то, чтобы что-либо сделать)', 'She spent a lot of time and effort on her training.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to be skilled at something', 'умело делать что-либо; хорошо владеть каким-либо навыком', 'He is skilled at controlling the ball.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to dribble', 'вести мяч (в футболе, баскетболе)', 'She dribbled past two defenders and passed the ball.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+  ['to play under pressure', 'играть под давлением', 'Great players can stay calm and play well under pressure.', 'Sports · Lesson 15 Nov · Fair Play & Football'],
+
+  ['to get the ball rolling', 'положить начало делу, запустить процесс', 'Let’s get the ball rolling with a short warm-up.', 'Sports · Lesson 15 Nov · Ball Idioms'],
+  ['to start the ball rolling', 'дать начало чему-либо, запустить процесс', 'The captain started the ball rolling by suggesting a team meeting.', 'Sports · Lesson 15 Nov · Ball Idioms'],
+  ['to be on the ball', 'быть начеку, быстро соображать и действовать', 'The goalkeeper was really on the ball throughout the match.', 'Sports · Lesson 15 Nov · Ball Idioms'],
+  ['to take your eye off the ball', 'отвлечься от главного, упустить что-либо из виду', 'We can’t take our eye off the ball if we want to win.', 'Sports · Lesson 15 Nov · Ball Idioms'],
+  ['to move the goalposts', 'менять правила или требования по ходу дела', 'They moved the goalposts by changing the rules just before the final.', 'Sports · Lesson 15 Nov · Ball Idioms'],
+  ['a level playing field', 'равные условия для всех', 'The new rules are meant to create a level playing field for every team.', 'Sports · Lesson 15 Nov · Ball Idioms'],
+  ['to score an own goal', 'забить гол в свои ворота; перен. навредить самому себе', 'The defender scored an own goal in the final minutes.', 'Sports · Lesson 15 Nov · Ball Idioms'],
+  ['a whole new ball game', 'совершенно другая ситуация, совсем другое дело', 'Playing in a national final is a whole new ball game.', 'Sports · Lesson 15 Nov · Ball Idioms'],
+
+  ['martial arts', 'боевые искусства', 'She has been learning martial arts for two years.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to exercise the entire body', 'тренировать всё тело', 'Swimming is a good way to exercise the entire body.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['stamina', 'выносливость', 'Cycling uphill takes a lot of stamina.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to improve your stamina', 'повышать свою выносливость', 'Running regularly can improve your stamina.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['flexibility', 'гибкость', 'Yoga can improve your flexibility.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['suppleness', 'гибкость, пластичность (особенно тела и движений)', 'Gymnasts need strength as well as suppleness.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['coordination', 'координация движений', 'This exercise helps improve hand–eye coordination.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['improvement', 'улучшение; прогресс', 'There has been a clear improvement in her balance.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['agility', 'ловкость, подвижность', 'The player’s agility helped her avoid the defenders.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['courtesy', 'вежливость, учтивость', 'The instructor treated everyone with courtesy.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['consideration for others', 'внимательное, уважительное отношение к окружающим', 'Martial arts training can teach consideration for others.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to get a black belt', 'получить чёрный пояс', 'He trained for years before he got his black belt.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to do a forward roll', 'делать кувырок вперёд', 'The children learnt to do a forward roll on the mat.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to do a cartwheel', 'делать колесо', 'She can do a cartwheel across the gym.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to feel dizzy', 'чувствовать головокружение', 'I felt dizzy after spinning around several times.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['elegantly', 'изящно, элегантно', 'The gymnast moved elegantly across the floor.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to give up', 'бросить, отказаться от занятия; сдаться', 'He wanted to give up, but his coach encouraged him to continue.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to give something a try', 'попробовать что-либо', 'I had never tried karate, but I decided to give it a try.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to warm up', 'разминаться; разминка перед тренировкой', 'Always warm up before you start exercising.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+  ['to get out of breath', 'запыхаться, начать задыхаться от нагрузки', 'I got out of breath running up the stairs.', 'Sports · Lesson 15 Nov · Martial Arts & Gymnastics'],
+
+  ['self-defence', 'самооборона', 'She took a self-defence class before travelling alone.', 'Sports · Lesson 15 Nov · Self Vocabulary'],
+  ['self-confidence', 'уверенность в себе', 'Learning a new skill can build self-confidence.', 'Sports · Lesson 15 Nov · Self Vocabulary'],
+  ['self-discipline', 'самодисциплина', 'Training for a competition requires self-discipline.', 'Sports · Lesson 15 Nov · Self Vocabulary'],
+  ['self-control', 'самообладание, самоконтроль', 'It takes self-control to keep practising when you feel tired.', 'Sports · Lesson 15 Nov · Self Vocabulary'],
+  ['self-development', 'саморазвитие', 'Sport can be part of a person’s self-development.', 'Sports · Lesson 15 Nov · Self Vocabulary'],
+  ['self-respect', 'самоуважение', 'Keeping your promises to yourself can strengthen your self-respect.', 'Sports · Lesson 15 Nov · Self Vocabulary'],
+  ['to defend yourself', 'защищать себя, постоять за себя', 'The course teaches basic ways to defend yourself.', 'Sports · Lesson 15 Nov · Self Vocabulary'],
+  ['to boost your self-confidence', 'повышать уверенность в себе', 'Achieving a small goal can boost your self-confidence.', 'Sports · Lesson 15 Nov · Self Vocabulary'],
+
+  ['ongoing commitment', 'постоянная самоотдача, приверженность делу', 'Learning to compete at a high level takes ongoing commitment.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['determined', 'целеустремлённый, решительный', 'She was determined to finish the race.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['determination', 'целеустремлённость, решимость', 'His determination helped him recover after the injury.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['to admire somebody', 'восхищаться кем-либо', 'I admire athletes who keep working hard after a setback.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['admiration', 'восхищение', 'The young players watched their coach with admiration.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['an obsession', 'одержимость, навязчивая страсть', 'Winning became an obsession, and he forgot to enjoy the game.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['to be obsessive about something', 'быть одержимым чем-либо', 'She is obsessive about tracking every training session.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['to make sacrifices', 'идти на жертвы, чем-то жертвовать ради цели', 'He made sacrifices to train for the championship.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['to set somebody apart from others', 'выделять кого-либо среди остальных', 'Her determination set her apart from the other competitors.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['to push yourself to the limit', 'доводить себя до предела возможностей', 'You should not push yourself to the limit every day.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['to apply yourself to something', 'усердно заниматься чем-либо, прилагать усилия', 'If you apply yourself to your training, you will improve.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['drive', 'стремление к успеху, внутренняя мотивация', 'Her drive helped her return to training after a difficult season.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['tolerant', 'терпимый, снисходительный к различиям', 'A good team is tolerant of different strengths and weaknesses.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['a competitor', 'участник соревнования; соперник', 'Every competitor must follow the same rules.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['performance', 'выступление; результативность', 'The team gave an excellent performance in the final.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['to perform', 'выступать; выполнять, исполнять', 'The athletes performed well under pressure.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['to lack something', 'испытывать недостаток чего-либо, не иметь чего-либо', 'The team has talent but lacks experience.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+  ['to stick to a training routine', 'придерживаться режима тренировок', 'It is easier to improve when you stick to a training routine.', 'Sports · Lesson 15 Nov · Getting to the Top'],
+
+  ['owing to', 'вследствие, по причине (перед существительным или герундием)', 'Owing to an injury, he missed the final.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to owe something to somebody', 'быть обязанным кому-либо чем-либо; быть благодарным за что-либо', 'I owe my progress to my coach and teammates.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to owe your success to somebody', 'быть обязанным кому-либо своим успехом', 'She owes much of her success to years of patient training.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['passion', 'страсть, сильное увлечение', 'His passion for the game was obvious.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to have a passion for something', 'страстно увлекаться чем-либо', 'She has a passion for gymnastics.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to be passionate about something', 'страстно увлекаться чем-либо', 'He is passionate about helping young athletes.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['impact', 'влияние, воздействие', 'The coach had a positive impact on the whole team.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to have a lasting impact on something / somebody', 'оказывать долговременное влияние на что-либо / кого-либо', 'Her support had a lasting impact on his confidence.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to inspire', 'вдохновлять', 'Her comeback inspired other athletes.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['inspiration', 'вдохновение; источник вдохновения', 'His older sister was his inspiration.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['inspiring', 'вдохновляющий (о человеке, истории, событии)', 'It was an inspiring story of determination.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['inspirational', 'вдохновляющий, воодушевляющий', 'The coach gave an inspirational speech before the match.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['a source of inspiration', 'источник вдохновения', 'Her first coach remains a source of inspiration.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to occur', 'происходить, случаться', 'The accident occurred during the second half of the match.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['an occurrence', 'случай, событие, явление', 'Injuries are an unfortunate occurrence in contact sports.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['a common occurrence', 'обычное, частое явление', 'Minor injuries are a common occurrence in this sport.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to require something', 'требовать чего-либо', 'This level of competition requires a lot of practice.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['a requirement', 'требование; необходимое условие', 'A high level of fitness is a requirement for the role.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to require considerable courage', 'требовать значительной смелости', 'Returning to competition after an injury can require considerable courage.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to infer', 'делать вывод на основании имеющейся информации', 'From her steady progress, we can infer that the new training plan is working.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to handle pressure', 'справляться с давлением', 'Experienced players learn to handle pressure.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to handle mental intensity', 'справляться с высокой психологической нагрузкой', 'The players must handle the mental intensity of a close final.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['unbeaten', 'непобеждённый', 'The team remained unbeaten throughout the season.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to go unbeaten', 'пройти сезон / турнир без поражений', 'They went unbeaten for the whole season.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to surpass something', 'превзойти что-либо', 'The athlete surpassed her previous record.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to surpass expectations', 'превзойти ожидания', 'The young team surpassed everyone’s expectations.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to encourage somebody to do something', 'побуждать, подбадривать кого-либо что-либо сделать', 'The coach encouraged the player to keep trying.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['encouragement', 'поддержка, ободрение', 'A few words of encouragement helped him continue.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to praise somebody for something', 'хвалить кого-либо за что-либо', 'The coach praised her for her hard work.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['mental toughness', 'психологическая стойкость, сила воли', 'Mental toughness helps athletes keep going when a competition gets difficult.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['humility', 'скромность', 'Despite her success, she spoke about her teammates with humility.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to show humility', 'проявлять скромность', 'He showed humility after winning and thanked his opponents.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['to recover from an injury', 'восстановиться после травмы', 'It took her six months to recover from the injury.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['a comeback', 'возвращение после перерыва или неудачи', 'The runner made a remarkable comeback after her injury.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['a defeat', 'поражение', 'The team learnt a lot from its defeat in the semi-final.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['concentration', 'концентрация внимания', 'Good concentration is essential during a penalty shoot-out.', 'Sports · Lesson 15 Nov · Beyond Talent'],
+  ['teamwork', 'командная работа', 'Winning the tournament required skill and teamwork.', 'Sports · Lesson 15 Nov · Beyond Talent']
+].map(([word, translation, example, lesson]) => ({ word, translation, example, lesson })) };
 // 23 Nov: Anastasia Lyon — new words from the latest lesson
 const NOV23_ANASTASIA_LYON = { 'Anastasia Lyon': [
   ['to speak up', 'говорить громче, чтобы тебя услышали; также — высказаться, не промолчать', 'She spoke up so everyone at the back could hear. He finally spoke up about the problem.'],
@@ -10973,7 +11096,7 @@ const OCT9_WORDS = {
   { const ly = data.students.find(s => s.name === 'Lyosha'); if (ly) ly.words = ly.words.filter(w => w.word !== 'plain water'); }
   { const mi = data.students.find(s => s.name === 'Milana'); if (mi) mi.words = mi.words.filter(w => w.word !== 'a regular'); }
   const normWord = s => s.toLowerCase().replace(/\([^)]*\)/g, '').replace(/^(to|a|an|the)\s+/, '').replace(/\s+/g, ' ').trim();
-  [OCT9_WORDS, OCT12_WORDS, OCT16_WORDS, OCT19_WORDS, OCT24_WORDS, OCT25_WORDS, OCT26_WORDS, OCT28_WORDS, NOV1_WORDS, NOV3_WORDS, NOV3_TROFIM, NOV7_WORDS, NOV7B_WORDS, NOV9_WORDS, NOV9L_WORDS, NOV15_WORDS, NOV15B_WORDS, NOV16_WORDS, YULIA_OWN, NOV18_WORDS, NOV18B_WORDS, NOV23_YULIYA, NOV23_ANASTASIA, NOV23_ANASTASIA_LYON, NOV23_CAROLINA, NOV23_MILANA, M5_WORDS].flatMap(Object.entries).forEach(([name, list]) => {
+  [OCT9_WORDS, OCT12_WORDS, OCT16_WORDS, OCT19_WORDS, OCT24_WORDS, OCT25_WORDS, OCT26_WORDS, OCT28_WORDS, NOV1_WORDS, NOV3_WORDS, NOV3_TROFIM, NOV7_WORDS, NOV7B_WORDS, NOV9_WORDS, NOV9L_WORDS, NOV15_WORDS, NOV15B_WORDS, NOV16_WORDS, YULIA_OWN, NOV18_WORDS, NOV18B_WORDS, NOV27_KATYA_SPORTS, NOV23_YULIYA, NOV23_ANASTASIA, NOV23_ANASTASIA_LYON, NOV23_CAROLINA, NOV23_MILANA, M5_WORDS].flatMap(Object.entries).forEach(([name, list]) => {
     const st = data.students.find(s => s.name === name);
     if (!st) return;
     // replaced cards: 'to clock' was a mishearing of 'to clog'; labels card now shows both options
@@ -10989,6 +11112,19 @@ const OCT9_WORDS = {
       st.words.push({ id: uid(), word: w.word, ipa: w.ipa || '', translation: w.translation, example: w.example, lesson: w.lesson, by: 'teacher' });
     });
   });
+
+  // Move Katya's already-seeded sports terms into the six selectable sports subtopics.
+  const katyaSportsStudent = data.students.find(s => s.name === 'Katya');
+  if (katyaSportsStudent) {
+    const topicByWord = new Map(NOV27_KATYA_SPORTS.Katya.map(w => [normWord(w.word), w.lesson]));
+    topicByWord.set(normWord('to compete at national level'), 'Sports · Lesson 15 Nov · Fair Play & Football');
+    // Split the previous combined card into the two dedicated entries above.
+    katyaSportsStudent.words = katyaSportsStudent.words.filter(w => w.word !== 'a spectator sport / spectators');
+    katyaSportsStudent.words.forEach(w => {
+      const topic = topicByWord.get(normWord(w.word));
+      if (topic) w.lesson = topic;
+    });
+  }
 
   // Karina Kar asked for English definitions instead of Russian translations
   const karinaKar = data.students.find(s => s.name === 'Karina Kar');
