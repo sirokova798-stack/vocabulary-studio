@@ -9770,6 +9770,55 @@ const NOV18B_WORDS = {"Anastasia Lyon": [["to be good on paper / to look good on
 Object.keys(NOV18B_WORDS).forEach(n => { NOV18B_WORDS[n] = NOV18B_WORDS[n].map(([word, translation, example]) => ({ word, translation, example, lesson: 'Latest Lesson' })); });
 const NOV18_WORDS = {"Ekaterina": [["forbidden / to forbid", "запрещённый / запрещать (forbid – forbade – forbidden)", "Tesla’s autopilot is forbidden in Turkey."]], "Anastasia Lyon": [["to recharge (your batteries)", "восстановить силы, «перезарядиться»", "After a difficult day, I need to recharge."], ["a valley", "долина", "The village lies in a green valley."], ["not … until after", "не раньше чем после…, только после (not until after nine = только после девяти)", "I don’t go to bed until after midnight. She didn’t call until after lunch. We won’t know the results until after the weekend."], ["to have a lie-in / to sleep in", "поспать подольше, поваляться в постели (утром)", "On Sundays I like to have a lie-in. I slept in and missed breakfast."]]};
 Object.keys(NOV18_WORDS).forEach(n => { NOV18_WORDS[n] = NOV18_WORDS[n].map(([word, translation, example]) => ({ word, translation, example, lesson: 'Latest Lesson' })); });
+const DEC4_WORDS = {
+  Anastasia: [
+    ['to solve a problem', 'решить проблему / задачу', 'We need to solve this problem before Friday.'],
+    ['to pay the bills', 'оплачивать счета; зарабатывать на жизнь (в контексте дохода)', 'She works evenings to help pay the bills.'],
+    ['intentionally', 'намеренно, умышленно', 'He didn’t break it intentionally.'],
+    ['my bad (informal)', 'моя ошибка; сам виноват (разговорное)', 'My bad — I sent you the wrong file.'],
+    ['it’s not a big deal', 'ничего страшного; это не такая уж большая проблема', 'It’s not a big deal if we arrive a few minutes late.'],
+    ['from a third party', 'от третьего лица; со стороны другого человека или организации', 'It can be useful to get an opinion from a third party.'],
+    ['a life partner', 'спутник / спутница жизни; постоянный партнёр (не обязательно супруг)', 'She hopes to find a life partner who shares her values.'],
+    ['to break up with somebody', 'расстаться с кем-либо (прекратить романтические отношения)', 'He broke up with his girlfriend last month.'],
+    ['to appear', 'появляться; казаться (в зависимости от конструкции)', 'A message appeared on the screen.'],
+    ['to accelerate', 'ускорять(ся); набирать скорость', 'The car accelerated as it entered the motorway.'],
+    ['sticky', 'липкий; вязкий', 'The table felt sticky after someone spilled juice on it.'],
+
+  ].map(([word, translation, example]) => ({ word, translation, example, lesson: 'Latest Lesson' })),
+  'Anastasia Lyon': [
+
+
+
+
+    ['to get along well (with somebody)', 'хорошо ладить (с кем-либо)', 'She gets along well with her new colleagues.']
+  ].map(([word, translation, example]) => ({ word, translation, example, lesson: 'Latest Lesson' })),
+  Yuliya: [
+    ['to be under the weather', 'плохо себя чувствовать, быть нездоровым (разговорное)', 'I’m feeling a bit under the weather today.'],
+    ['adolescence', 'подростковый возраст', 'Many people become more independent during adolescence.'],
+    ['a cornea', 'роговица — прозрачная передняя часть глаза', 'The cornea helps focus light onto the retina.'],
+    ['to intervene / intervention', 'вмешаться / вмешательство', 'The teacher intervened before the argument became serious. The intervention helped calm everyone down.'],
+    ['to interfere with something', 'мешать чему-либо; нарушать работу чего-либо', 'The noise interferes with my concentration.'],
+    ['be likely to do something / there is a likelihood of something', 'вероятно, что что-то произойдёт / существует вероятность чего-либо', 'It is likely to rain tonight. There is a likelihood of delays.']
+  ].map(([word, translation, example]) => ({ word, translation, example, lesson: 'Latest Lesson' })),
+  Trofim: [
+    ['a refusal', 'отказ', 'He received a refusal after submitting his application.'],
+    ['a fine / to fine somebody', 'штраф / оштрафовать кого-либо', 'She received a fine for speeding. The police fined him for parking illegally.'],
+    ['to exceed the speed limit', 'превысить ограничение скорости', 'He was fined for exceeding the speed limit.'],
+    ['to draw a conclusion', 'сделать вывод', 'We can draw a conclusion from the results of the survey.'],
+    ['to submit data for a specific reason / purpose', 'представить данные по конкретной причине / для определённой цели', 'The company submitted the data for an independent review.'],
+    ['a cardiologist', 'кардиолог', 'The cardiologist examined her heart.'],
+    ['to neglect somebody / something', 'пренебрегать кем-либо / чем-либо; не уделять должного внимания', 'He neglected his health while working long hours.'],
+    ['duration', 'продолжительность, длительность', 'The duration of the course is six weeks.'],
+    ['an abandoned house', 'заброшенный дом', 'They explored an abandoned house at the edge of the village.'],
+    ['to abandon somebody', 'бросить, оставить кого-либо (не оказав поддержки)', 'She felt that her friends had abandoned her.'],
+    ['a cocoon', 'кокон', 'The caterpillar formed a cocoon around itself.'],
+    ['a caterpillar', 'гусеница', 'A caterpillar was crawling across the leaf.'],
+    ['hilarious', 'уморительный, очень смешной', 'The film was absolutely hilarious.'],
+    ['at high altitude', 'на большой высоте (над уровнем моря)', 'The village is located at high altitude.'],
+    ['an emergency / an urgent situation', 'чрезвычайная ситуация / срочная ситуация', 'Call this number in an emergency. We need to act quickly in this urgent situation.'],
+    ['financially stable', 'финансово стабильный, материально обеспеченный', 'They are financially stable and can afford to save each month.']
+  ].map(([word, translation, example]) => ({ word, translation, example, lesson: 'Latest Lesson' }))
+};
 const DEC3_ANASTASIA_LYON = { 'Anastasia Lyon': [
   { word: 'to award damages / compensation', translation: 'присудить возмещение убытков / компенсацию (в судебном решении)', example: 'The court awarded damages to the claimant.', lesson: 'Law' },
   { word: 'to be bound by a law / contract', translation: 'быть обязанным соблюдать закон / быть связанным условиями договора', example: 'Both parties are bound by the terms of the contract.', lesson: 'Law' },
@@ -11128,7 +11177,7 @@ const OCT9_WORDS = {
   { const ly = data.students.find(s => s.name === 'Lyosha'); if (ly) ly.words = ly.words.filter(w => w.word !== 'plain water'); }
   { const mi = data.students.find(s => s.name === 'Milana'); if (mi) mi.words = mi.words.filter(w => w.word !== 'a regular'); }
   const normWord = s => s.toLowerCase().replace(/\([^)]*\)/g, '').replace(/^(to|a|an|the)\s+/, '').replace(/\s+/g, ' ').trim();
-  [OCT9_WORDS, OCT12_WORDS, OCT16_WORDS, OCT19_WORDS, OCT24_WORDS, OCT25_WORDS, OCT26_WORDS, OCT28_WORDS, NOV1_WORDS, NOV3_WORDS, NOV3_TROFIM, NOV7_WORDS, NOV7B_WORDS, NOV9_WORDS, NOV9L_WORDS, NOV15_WORDS, NOV15B_WORDS, NOV16_WORDS, YULIA_OWN, NOV18_WORDS, NOV18B_WORDS, NOV27_KATYA_SPORTS, DEC3_ANASTASIA_LYON, NOV23_YULIYA, NOV23_ANASTASIA, NOV23_ANASTASIA_LYON, NOV23_CAROLINA, NOV23_MILANA, M5_WORDS].flatMap(Object.entries).forEach(([name, list]) => {
+  [OCT9_WORDS, OCT12_WORDS, OCT16_WORDS, OCT19_WORDS, OCT24_WORDS, OCT25_WORDS, OCT26_WORDS, OCT28_WORDS, NOV1_WORDS, NOV3_WORDS, NOV3_TROFIM, NOV7_WORDS, NOV7B_WORDS, NOV9_WORDS, NOV9L_WORDS, NOV15_WORDS, NOV15B_WORDS, NOV16_WORDS, YULIA_OWN, NOV18_WORDS, NOV18B_WORDS, NOV27_KATYA_SPORTS, DEC3_ANASTASIA_LYON, DEC4_WORDS, NOV23_YULIYA, NOV23_ANASTASIA, NOV23_ANASTASIA_LYON, NOV23_CAROLINA, NOV23_MILANA, M5_WORDS].flatMap(Object.entries).forEach(([name, list]) => {
     const st = data.students.find(s => s.name === name);
     if (!st) return;
     // replaced cards: 'to clock' was a mishearing of 'to clog'; labels card now shows both options
