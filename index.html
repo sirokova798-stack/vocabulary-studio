@@ -11176,6 +11176,12 @@ const OCT9_WORDS = {
   Object.entries(NOV1_DATES).forEach(([n, l]) => { const st = data.students.find(s => s.name === n); if (st) st.words.forEach(w => { if (w.lesson === 'Lesson 1 Nov') w.lesson = l; }); });
   { const ly = data.students.find(s => s.name === 'Lyosha'); if (ly) ly.words = ly.words.filter(w => w.word !== 'plain water'); }
   { const mi = data.students.find(s => s.name === 'Milana'); if (mi) mi.words = mi.words.filter(w => w.word !== 'a regular'); }
+  const milanaCardUpdates = [
+    ['to admit doing something', 'admit something / admit that… / admit doing something', 'признать что-то / признать, что… / признаться, что сделал(а) что-то', 'She admitted her mistake. He admitted that he was wrong. They admitted breaking the rules.'],
+    ['an offensive joke', 'offensive / an offensive joke', 'обидный, оскорбительный / оскорбительная шутка', 'Someone told an offensive joke, and nobody laughed.'],
+    ['to wash the dishes', 'wash the dishes / wash up (BrE)', 'мыть посуду', 'I’ll wash up after dinner.'],
+  ];
+
   const normWord = s => s.toLowerCase().replace(/\([^)]*\)/g, '').replace(/^(to|a|an|the)\s+/, '').replace(/\s+/g, ' ').trim();
   [OCT9_WORDS, OCT12_WORDS, OCT16_WORDS, OCT19_WORDS, OCT24_WORDS, OCT25_WORDS, OCT26_WORDS, OCT28_WORDS, NOV1_WORDS, NOV3_WORDS, NOV3_TROFIM, NOV7_WORDS, NOV7B_WORDS, NOV9_WORDS, NOV9L_WORDS, NOV15_WORDS, NOV15B_WORDS, NOV16_WORDS, YULIA_OWN, NOV18_WORDS, NOV18B_WORDS, NOV27_KATYA_SPORTS, DEC3_ANASTASIA_LYON, DEC4_WORDS, NOV23_YULIYA, NOV23_ANASTASIA, NOV23_ANASTASIA_LYON, NOV23_CAROLINA, NOV23_MILANA, M5_WORDS].flatMap(Object.entries).forEach(([name, list]) => {
     const st = data.students.find(s => s.name === name);
@@ -11188,6 +11194,10 @@ const OCT9_WORDS = {
     st.words.forEach(w => { const n = list.find(x => x.word === w.word); if (n) { w.translation = n.translation; w.example = n.example; } });
     const have = new Set(st.words.map(w => normWord(w.word)));
     list.forEach(w => {
+      if (name === 'Milana') {
+        const update = milanaCardUpdates.find(([previous]) => previous === w.word);
+        if (update && have.has(normWord(update[1]))) return;
+      }
       if (have.has(normWord(w.word))) return;
       have.add(normWord(w.word));
       st.words.push({ id: uid(), word: w.word, ipa: w.ipa || '', translation: w.translation, example: w.example, lesson: w.lesson, by: 'teacher' });
@@ -11217,6 +11227,85 @@ const OCT9_WORDS = {
       if (topic) w.lesson = topic;
     });
   }
+
+  const milanaLessonWords = [
+    ["leave someone on read","прочитать чьё-то сообщение и не ответить","You left me on read all afternoon."],
+    ["hear a rumour about someone","услышать слух о ком-то","I heard a rumour about my neighbour, but I don’t know if it’s true."],
+    ["gossip","сплетни","I try to stay out of office gossip."],
+    ["get the wrong idea about someone","составить ошибочное впечатление о ком-то","I got the wrong idea about her because she was so quiet at first."],
+    ["be picky about something","быть привередливым в чём-то","I’m picky about coffee, so I usually make it at home."],
+    ["accurate / an accurate description","точный / точное описание","The witness gave an accurate description of the car."],
+    ["by accident","случайно","I deleted the photo by accident."],
+    ["forget to hit send","забыть нажать «Отправить»","I wrote the message but forgot to hit send."],
+    ["change your mind","передумать","Let me know if you change your mind."],
+    ["keep something private","оставить что-то при себе, не разглашать","I’d like to keep this conversation private."],
+    ["a dealbreaker","то, с чем категорически не готов мириться","For me, dishonesty is a dealbreaker."],
+    ["a red flag / a yellow flag / a green flag","тревожный сигнал / повод присмотреться / хороший знак","Lying is a red flag. Mixed signals might be a yellow flag. Respecting your boundaries is a green flag."],
+    ["double standards","двойные стандарты","It’s a double standard to criticise me for doing the same thing you do."],
+    ["get offended","обидеться","He got offended when I laughed at his suggestion."],
+    ["harsh","резкий, жёсткий, суровый","That was a harsh thing to say."],
+    ["tough","трудный, тяжёлый / стойкий","It was a tough decision. She’s tough and doesn’t give up easily."],
+    ["decent","порядочный / вполне приличный","He’s a decent person. We found a decent hotel near the station."],
+    ["sincerity","искренность","I appreciated the sincerity of her apology."],
+    ["sarcastic / sarcasm","саркастичный / сарказм","His sarcastic reply made me laugh. Sarcasm can be hard to spot in a text."],
+    ["irony / ironic","ирония / ироничный","It’s ironic that the fire station burned down. She pointed out the irony."],
+    ["meta-irony / post-irony","метаирония / постирония","The video uses meta-irony to poke fun at its own jokes. With post-irony, it can be hard to tell whether the speaker is joking or being sincere."],
+    ["mainstream","мейнстримный, популярный у широкой аудитории","That style of music went mainstream a few years ago."],
+    ["hide your feelings behind humour","скрывать свои чувства за шутками","She often hides her feelings behind humour when she’s upset."],
+    ["a control freak","человек, которому нужно всё контролировать","I can be a bit of a control freak when I’m planning a trip."],
+    ["a geek","гик, человек, увлечённый какой-то областью","He’s a computer geek who builds his own keyboards."],
+    ["a hype friend","друг, который тебя подбадривает и радуется твоим успехам (разг.)","My hype friend sent me a voice note to cheer me on before the interview."],
+    ["jealousy","ревность, зависть","She felt a little jealousy when her friend got the job she wanted."],
+    ["talk badly about someone","плохо отзываться о ком-то","I don’t like it when people talk badly about their friends behind their backs."],
+    ["cancel plans at the last minute","отменить планы в последний момент","We had to cancel our plans at the last minute."],
+    ["cancel on someone","отменить встречу или планы с кем-то, подведя его","I’m sorry I had to cancel on you yesterday."],
+    ["barely see each other","почти не видеться","We work different shifts, so we barely see each other."],
+    ["get annoyed","начать раздражаться","I get annoyed when people talk over me."],
+    ["break up with someone","расстаться с кем-то","She broke up with him last month."],
+    ["draw the line at something","провести черту, решить, чего дальше не потерпишь","I can take a joke, but I draw the line at personal insults."],
+    ["put up with something","мириться с чем-то, терпеть","I can’t put up with that noise every night."],
+    ["petty / argue about something petty","мелочный, пустяковый / спорить из-за ерунды","We spent an hour arguing about something petty."],
+    ["for the sake of someone or something","ради кого-то или чего-то","We took a break for the sake of everyone’s sanity."],
+    ["out of the question","об этом не может быть и речи","Going out in this storm is out of the question."],
+    ["a non-negotiable","принципиальное условие, по которому не готов уступать","Having weekends free is a non-negotiable for me."],
+    ["roll your eyes","закатить глаза","She rolled her eyes when I told the same joke again."],
+    ["sit through a film","высидеть фильм до конца","I sat through the whole film even though I was bored."],
+    ["afterwards","потом, после этого","We had dinner and went for a walk afterwards."],
+    ["lend someone money (lend – lent – lent)","дать кому-то деньги в долг","A friend lent me some money to cover the bill."],
+    ["borrow money from someone","взять у кого-то деньги в долг","I borrowed some money from my sister."],
+    ["take out a loan","взять кредит","They took out a loan to buy a car."],
+    ["a large sum of money","крупная сумма денег","Someone paid a large sum of money for the painting."],
+    ["split the bill / split it fifty-fifty","разделить счёт / поделить пополам","Shall we split the bill? There are two of us, so let’s split it fifty-fifty."],
+    ["snore / sneeze","храпеть / чихать","He snores when he sleeps on his back. Pollen makes me sneeze."],
+    ["have a cold","быть простуженным","I have a cold, so I’m staying home today."],
+    ["torture","пытка, мучение","Waiting for the results felt like torture."],
+    ["an adult","взрослый","Children must be accompanied by an adult."],
+    ["a generation","поколение","Every generation grows up with different technology."],
+    ["at my age","в моём возрасте","My mum was already living on her own at my age."],
+    ["a ceiling","потолок","The ceiling in this room is quite low."],
+    ["on the shelf","на полке","The spare mugs are on the top shelf."],
+    ["a predictor of something","признак или фактор, по которому можно что-то предсказать","Past performance can be a predictor of future results."],
+  ];
+  const milanaWordKey = word => normWord(word.trim())
+    .replace(/^(be)\s+/, '')
+    .replace(/\bsomebody\b/g, 'someone')
+    .replace(/\bone[’']s\b/g, 'your')
+    .replace(/[.?!]+$/, '');
+  const milanaCardKeys = word => word.split(/\s*\/\s*/).map(milanaWordKey);
+  const milanaSavedKeys = new Set(milana.words.flatMap(w => milanaCardKeys(w.word)));
+  milanaCardUpdates.forEach(([previous, word, translation, example]) => {
+    const card = milana.words.find(w => w.word === previous && w.by === 'teacher');
+    const keys = milanaCardKeys(word);
+    if (!card || keys.some(key => key !== milanaWordKey(previous) && milanaSavedKeys.has(key))) return;
+    Object.assign(card, { word, translation, example });
+    keys.forEach(key => milanaSavedKeys.add(key));
+  });
+  milanaLessonWords.forEach(([word, translation, example]) => {
+    const keys = milanaCardKeys(word);
+    if (keys.some(key => milanaSavedKeys.has(key))) return;
+    keys.forEach(key => milanaSavedKeys.add(key));
+    milana.words.push({ id: uid(), word, translation, example, lesson: 'Latest Lesson', by: 'teacher' });
+  });
 
   // Karina Kar asked for English definitions instead of Russian translations
   const karinaKar = data.students.find(s => s.name === 'Karina Kar');
