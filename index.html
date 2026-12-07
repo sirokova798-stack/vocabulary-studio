@@ -11307,6 +11307,156 @@ const OCT9_WORDS = {
     milana.words.push({ id: uid(), word, translation, example, lesson: 'Latest Lesson', by: 'teacher' });
   });
 
+  const vladTopics = {
+    "Conversation": [
+      ["I have no idea.", "Понятия не имею.", "“Where are my keys?” “I have no idea.”"],
+      ["guess", "угадывать, догадываться", "Can you guess what’s in the box?"],
+      ["It depends on the situation.", "Зависит от ситуации.", "“Do you always take the train?” “It depends on the situation.”"],
+      ["Can you speak more slowly?", "Можешь говорить помедленнее?", "Can you speak more slowly? I’m still learning English."],
+      ["I don’t understand.", "Я не понимаю.", "I don’t understand this question."],
+      ["I prefer tea.", "Я предпочитаю чай.", "Thanks, but I prefer tea."],
+      ["What’s happening?", "Что происходит?", "Why is everyone outside? What’s happening?"],
+      ["Where are you going?", "Куда ты идёшь?", "Where are you going after class?"],
+      ["Where are you from?", "Откуда ты?", "“Where are you from?” “I’m from Poland.”"],
+      ["Can you talk?", "Можешь сейчас говорить?", "Hi! Can you talk, or are you at work?"],
+      ["Just a minute.", "Одну минутку.", "Just a minute. I need to find my keys."],
+      ["Do you want to meet?", "Хочешь встретиться?", "Do you want to meet after work?"],
+      ["Maybe later.", "Может, позже.", "“Do you want to go for a walk?” “Maybe later.”"],
+      ["I need at least an hour.", "Мне нужен как минимум час.", "I need at least an hour to finish this."],
+    ],
+    "Daily Routine, Work & Study": [
+      ["a daily routine", "распорядок дня", "My daily routine starts with a cup of tea."],
+      ["get up", "вставать с постели", "I get up at seven on weekdays."],
+      ["have a shower", "принимать душ", "I have a shower before breakfast."],
+      ["have breakfast", "завтракать", "We have breakfast at home."],
+      ["make coffee", "готовить кофе", "I make coffee every morning."],
+      ["go to work by train", "ездить на работу на поезде", "I usually go to work by train."],
+      ["drive to work", "ездить на работу на машине", "I drive to work on Mondays."],
+      ["walk to work", "ходить на работу пешком", "I walk to work when it’s sunny."],
+      ["get to work", "добираться до работы", "How long does it take you to get to work?"],
+      ["start work / finish work", "начинать работу / заканчивать работу", "I start work at nine and finish work at five."],
+      ["work from home", "работать из дома", "She works from home twice a week."],
+      ["a timetable", "расписание", "Let’s check the train timetable."],
+      ["have lunch at work", "обедать на работе", "I usually have lunch at work."],
+      ["eat at my desk", "есть за своим рабочим столом", "I don’t like eating at my desk."],
+      ["have lectures", "ходить на лекции, быть на лекциях по расписанию", "We have lectures on Monday mornings."],
+      ["have lunch at uni", "обедать в университете", "I often have lunch at uni with my friends."],
+      ["a library", "библиотека", "I study in the library after class."],
+      ["go home", "идти домой", "I usually go home at six."],
+      ["make dinner", "готовить ужин", "Let’s make dinner together."],
+      ["I do my meal prep on Sundays.", "По воскресеньям я готовлю еду на несколько дней вперёд.", "I do my meal prep on Sundays so I don’t have to cook every evening."],
+      ["go to bed", "ложиться спать", "I go to bed at about eleven."],
+      ["go on holiday", "ехать в отпуск", "We usually go on holiday in August."],
+    ],
+    "Time & Frequency": [
+      ["right now / at the moment", "прямо сейчас / в данный момент", "I can’t talk right now. I’m working at the moment."],
+      ["usually / often / sometimes", "обычно / часто / иногда", "I usually walk to work. I often take the train, and I sometimes drive."],
+      ["How often…?", "Как часто…?", "How often do you go to the gym?"],
+      ["What time…?", "Во сколько…?", "What time do you finish work?"],
+      ["once a week / twice a week", "раз в неделю / дважды в неделю", "I go for a run once a week and swim twice a week."],
+      ["every weekday", "каждый будний день", "She gets up at six every weekday."],
+      ["during the week", "в течение недели, по будням", "I don’t have much free time during the week."],
+      ["at the weekend", "на выходных, в выходные", "What are you doing at the weekend?"],
+      ["in the morning / in the afternoon / in the evening", "утром / днём / вечером", "I work in the morning, study in the afternoon and relax in the evening."],
+      ["at night", "ночью", "It’s quiet here at night."],
+      ["at about seven", "примерно в семь", "We usually have dinner at about seven."],
+      ["at half past six", "в половине седьмого (6:30)", "The train leaves at half past six."],
+      ["before work / after work", "до работы / после работы", "I have coffee before work and go for a walk after work."],
+      ["until late in the evening", "до позднего вечера", "The library is open until late in the evening."],
+      ["later", "позже", "I’ll call you later."],
+      ["still", "всё ещё", "Are you still at work?"],
+    ],
+    "Everyday Activities & Places": [
+      ["check my phone", "проверять телефон", "I check my phone after breakfast."],
+      ["read a message / write a message", "читать сообщение / писать сообщение", "I read her message and wrote a message back."],
+      ["My phone is ringing.", "У меня звонит телефон.", "My phone is ringing. I’ll be right back."],
+      ["listen to music", "слушать музыку", "I listen to music on the train."],
+      ["turn off the radio", "выключить радио", "Can you turn off the radio, please?"],
+      ["wait for the bus", "ждать автобус", "We’re waiting for the bus."],
+      ["at the bus stop", "на автобусной остановке", "I’ll meet you at the bus stop."],
+      ["pay for my coffee", "платить за свой кофе", "I used my card to pay for my coffee."],
+      ["order food", "заказывать еду", "Let’s order food tonight."],
+      ["a free table", "свободный столик", "Is there a free table for two?"],
+      ["sit by the window", "сидеть у окна", "Can we sit by the window?"],
+      ["ride a bike", "кататься на велосипеде", "I ride a bike to work in summer."],
+      ["go for a run", "выходить на пробежку", "I go for a run before breakfast."],
+      ["go for a walk", "пойти погулять", "Let’s go for a walk after lunch."],
+      ["walk the dog", "выгуливать собаку", "I walk the dog every morning."],
+      ["play football", "играть в футбол", "They play football after school."],
+      ["ski", "кататься на лыжах", "We ski in winter."],
+      ["go to the gym", "ходить в спортзал", "I go to the gym twice a week."],
+      ["a child / children", "ребёнок / дети", "One child was reading while the other children were playing."],
+      ["a car park (BrE) / a parking lot (AmE)", "парковка", "There’s a car park behind the library."],
+      ["There are birds outside.", "На улице птицы.", "Open the window. There are birds outside."],
+      ["There’s a cup of coffee on the table.", "На столе стоит чашка кофе.", "There’s a cup of coffee on the table for you."],
+      ["It’s very quiet on the street.", "На улице очень тихо.", "It’s very quiet on the street this morning."],
+      ["It’s snowy in Moscow.", "В Москве снежно.", "It’s snowy in Moscow today."],
+    ],
+    "Keanu Reeves": [
+      ["be famous", "быть известным", "The town is famous for its old castle."],
+      ["an interest", "интерес, увлечение", "She has an interest in music."],
+      ["also", "тоже, также", "I play football, and I also ride a bike."],
+      ["run a business", "вести бизнес", "They run a small business together."],
+      ["a business partner", "деловой партнёр", "She started the company with a business partner."],
+      ["a customer", "клиент, покупатель", "A customer asked about the new model."],
+      ["a motorcycle", "мотоцикл", "He rides a motorcycle to work."],
+      ["choose", "выбирать", "You can choose any colour you like."],
+      ["different", "разный, отличающийся", "The two bikes look different."],
+      ["look the same", "выглядеть одинаково", "These two jackets look the same."],
+      ["another", "другой, ещё один", "Could I have another cup of tea?"],
+      ["play in a band", "играть в музыкальной группе", "She plays in a band with her friends."],
+      ["give concerts", "давать концерты", "The band gives concerts in small towns."],
+      ["a way to do something", "способ что-то сделать", "We found a simple way to fix it."],
+      ["express yourself", "выражать себя", "Music is a good way to express yourself."],
+      ["outside work", "вне работы", "What do you like doing outside work?"],
+      ["explain how something works", "объяснить, как что-то работает", "Can you explain how this app works?"],
+      ["several", "несколько", "I’ve read the article several times."],
+      ["a good example of something", "хороший пример чего-то", "This photo is a good example of his work."],
+    ],
+    "Sunday & Moving House": [
+      ["spend most of the day", "проводить бо́льшую часть дня", "I spend most of the day at home on Sundays."],
+      ["in front of a computer", "перед компьютером", "She spends hours in front of a computer."],
+      ["spend less time online", "проводить меньше времени в интернете", "I want to spend less time online."],
+      ["have enough time", "иметь достаточно времени", "Do we have enough time to walk there?"],
+      ["move into a new flat", "переезжать в новую квартиру", "We’re moving into a new flat next month."],
+      ["on the fourth floor", "на четвёртом этаже", "Their flat is on the fourth floor."],
+      ["a lift", "лифт", "Let’s take the lift."],
+      ["carry a heavy box", "нести тяжёлую коробку", "Can you help me carry this heavy box?"],
+      ["upstairs", "наверх, наверху", "My books are upstairs. I’ll go upstairs and get them."],
+      ["be in a hurry", "спешить", "I can’t stop to talk. I’m in a hurry."],
+      ["When I’m tired, I order food instead of cooking.", "Когда я устаю, я заказываю еду вместо того, чтобы готовить.", "When I’m tired, I order food instead of cooking."],
+    ],
+    "KServe": [
+      ["be familiar with something", "быть знакомым с чем-то", "Are you familiar with this tool?"],
+      ["skip a section", "пропустить раздел", "You can skip this section if you already know the basics."],
+      ["an introductory section", "вводный раздел", "The guide has a short introductory section."],
+      ["read the guide", "читать руководство", "Read the guide before you get started."],
+      ["check the settings", "проверять настройки", "Check the settings before you save your changes."],
+      ["test a model", "тестировать модель", "We’ll test the model with a few sample inputs."],
+      ["generate a reply", "сгенерировать ответ", "The model can generate a reply in a few seconds."],
+    ],
+  };
+  const vladWordKey = word => normWord(word.trim().replace(/[‘’]/g, "'"))
+    .replace(/[.…?!]+$/, '');
+  const vladCardParts = value => value.split(/\s*\/\s*/);
+  const vladSavedKeys = new Set(vlad.words.flatMap(card => vladCardParts(card.word).map(vladWordKey)));
+  Object.entries(vladTopics).forEach(([lesson, rows]) => {
+    rows.forEach(([word, translation, example]) => {
+      const parts = vladCardParts(word);
+      const missing = parts.map((part, index) => ({ part, index }))
+        .filter(({ part }) => !vladSavedKeys.has(vladWordKey(part)));
+      if (!missing.length) return;
+
+      const translations = vladCardParts(translation);
+      const title = missing.map(({ part }) => part).join(' / ');
+      const meaning = translations.length === parts.length
+        ? missing.map(({ index }) => translations[index]).join(' / ')
+        : translation;
+      vlad.words.push({ id: uid(), word: title, translation: meaning, example, lesson, by: 'teacher' });
+      missing.forEach(({ part }) => vladSavedKeys.add(vladWordKey(part)));
+    });
+  });
+
   const katyaTopicWords = {
     Sports: [
       ["an amateur player", "игрок-любитель", "She’s an amateur player who trains three times a week."],
