@@ -11307,6 +11307,174 @@ const OCT9_WORDS = {
     milana.words.push({ id: uid(), word, translation, example, lesson: 'Latest Lesson', by: 'teacher' });
   });
 
+  const katyaTopicWords = {
+    Sports: [
+      ["an amateur player", "игрок-любитель", "She’s an amateur player who trains three times a week."],
+      ["an opponent", "соперник", "Her opponent won the first set."],
+      ["commitment to something", "преданность делу", "His commitment to the team never wavered."],
+      ["stubbornness", "упрямство", "His stubbornness made it hard for him to take the coach’s advice."],
+      ["elegant", "изящный", "She finished the routine with an elegant turn."],
+      ["talk someone into doing something", "уговорить кого-то что-то сделать", "My friends talked me into joining the relay team."],
+      ["send a player off", "удалить игрока с поля", "The referee sent a player off for a dangerous tackle."],
+      ["a cartwheel", "колесо в гимнастике", "She did a cartwheel across the mat."],
+      ["a forward roll", "кувырок вперёд", "We practised doing a forward roll on the mat."],
+      ["a relay", "эстафета", "Four runners from our school took part in the relay."],
+      ["lose your balance", "потерять равновесие", "I lost my balance and stepped off the beam."],
+      ["a draw", "ничья", "The match ended in a draw."],
+      ["a trial", "отборочное испытание", "He has a trial with the club next week."],
+      ["the stands", "трибуны", "We could hear our friends cheering from the stands."],
+    ],
+    Medicine: [
+      ["suffer from arthritis", "страдать артритом", "She’s suffered from arthritis for several years."],
+      ["suffer from asthma", "страдать астмой", "He suffers from asthma and carries an inhaler."],
+      ["specialise in genetic diseases", "специализироваться на генетических заболеваниях", "The clinic specialises in genetic diseases."],
+      ["rely on donations", "полагаться на пожертвования", "The hospice relies on donations to keep running."],
+      ["care for elderly patients", "ухаживать за пожилыми пациентами", "The nursing team cares for elderly patients."],
+      ["be exposed to radiation", "подвергнуться воздействию радиации", "Workers who may be exposed to radiation wear monitoring badges."],
+      ["a surgeon", "хирург", "The surgeon explained how long the operation would take."],
+      ["surgery", "операция, хирургическое вмешательство", "She needed surgery after the accident."],
+      ["an anaesthetist", "анестезиолог", "The anaesthetist met the patient before the operation."],
+      ["a radiologist", "врач-рентгенолог", "The radiologist reviewed the scan and sent a report to the doctor."],
+      ["an X-ray", "рентгеновский снимок", "The doctor ordered an X-ray of his ankle."],
+      ["a pharmacist", "фармацевт", "The pharmacist explained how to store the medicine."],
+      ["an obstetrician", "врач — акушер-гинеколог", "She discussed her birth plan with her obstetrician."],
+      ["pregnancy", "беременность", "She had regular check-ups throughout her pregnancy."],
+      ["childbirth", "роды", "The classes helped them prepare for childbirth."],
+      ["assess the risks", "оценить риски", "The medical team assessed the risks before the procedure."],
+      ["react badly to a drug", "плохо отреагировать на лекарство", "She reacted badly to the drug and told her doctor."],
+      ["induce unconsciousness", "вызвать потерю сознания", "The anaesthetic is used to induce unconsciousness before surgery."],
+      ["reassuring words", "ободряющие слова", "The nurse offered a few reassuring words before the scan."],
+      ["reassure a patient", "успокоить пациента", "The doctor tried to reassure the patient by explaining what would happen next."],
+      ["a parasite", "паразит", "The laboratory found a parasite in the sample."],
+      ["a bacterium / bacteria", "бактерия / бактерии", "A single bacterium can divide to produce two bacteria."],
+      ["a virus", "вирус", "The doctor explained that a virus had caused the infection."],
+      ["a vaccine", "вакцина", "A vaccine can help protect people from infection."],
+      ["prevent new cases of a disease", "предотвратить новые случаи заболевания", "The vaccination campaign helped prevent new cases of the disease."],
+      ["a follow-up appointment", "повторный приём", "I have a follow-up appointment next week."],
+      ["a medical procedure", "медицинская процедура", "The doctor explained what the medical procedure would involve."],
+      ["medical equipment", "медицинское оборудование", "The clinic raised money to buy new medical equipment."],
+      ["a piece of equipment", "единица оборудования", "The technician checked each piece of equipment before the procedure."],
+      ["monitor a patient’s condition", "следить за состоянием пациента", "The nurses monitored the patient’s condition overnight."],
+      ["an organ donor", "донор органов", "The family decided to honour her wish to be an organ donor."],
+      ["a suitable donor", "подходящий донор", "The team began looking for a suitable donor."],
+      ["a transplant", "пересадка органа", "He received a kidney transplant last year."],
+      ["permanent blindness", "необратимая слепота", "The injury resulted in permanent blindness in one eye."],
+      ["restore vision", "восстановить зрение", "The operation helped restore her vision."],
+      ["genetic", "генетический", "The doctors suspected a genetic cause."],
+      ["genetically modified", "генетически модифицированный", "The lab compared genetically modified plants with unmodified ones."],
+      ["a genetic disorder", "генетическое заболевание", "The tests confirmed that the child had a genetic disorder."],
+      ["a complication", "осложнение", "The doctor explained how the team would manage any complication."],
+      ["an unexpected complication", "непредвиденное осложнение", "An unexpected complication kept her in hospital for another night."],
+      ["delay a patient’s discharge", "отложить выписку пациента", "The doctors decided to delay the patient’s discharge until the test results came back."],
+      ["adapt to life after…", "приспособиться к жизни после…", "It took time to adapt to life after the operation."],
+      ["improve the quality of care", "повысить качество медицинской помощи", "The hospital changed its handover process to improve the quality of care."],
+      ["regulate your diet", "контролировать свой рацион", "Keeping a food diary helped him regulate his diet."],
+      ["prompt medical attention", "своевременная медицинская помощь", "The patient received prompt medical attention."],
+      ["the patient’s condition deteriorates", "состояние пациента ухудшается", "If the patient’s condition deteriorates, the team will reassess her."],
+      ["acupuncture", "иглоукалывание", "She had an acupuncture session on Friday."],
+      ["microsurgery", "микрохирургия", "The surgeon used microsurgery to repair a damaged nerve."],
+      ["work extra shifts", "работать в дополнительные смены", "Some nurses worked extra shifts over the holiday."],
+    ],
+    Communication: [
+      ["get in touch with someone", "связаться с кем-то", "I’ll get in touch with you when I have the details."],
+      ["stay in touch with someone", "поддерживать связь с кем-то", "We stayed in touch after we left school."],
+      ["lose touch with someone", "потерять связь с кем-то", "I lost touch with most of my classmates."],
+      ["bump into someone", "случайно встретить кого-то", "I bumped into an old friend at the station."],
+      ["track someone down", "разыскать кого-то", "I finally tracked down the photographer who took that picture."],
+      ["keep track of something", "следить за чем-то, быть в курсе", "I use a notebook to keep track of everything I need to do."],
+      ["catch up with someone", "пообщаться после перерыва, обменяться новостями", "Let’s meet for coffee and catch up."],
+      ["speak face to face", "разговаривать лично", "I’d rather speak face to face about this."],
+      ["make a phone call", "позвонить", "Can I borrow your phone to make a quick phone call?"],
+      ["take part in a meeting", "участвовать во встрече", "Everyone was invited to take part in the meeting."],
+      ["make an attempt to do something", "попытаться что-то сделать", "She made an attempt to explain what had happened."],
+      ["take place", "происходить, состояться", "The meeting will take place in the library."],
+      ["conduct research", "проводить исследование", "The team conducted research into how people communicate online."],
+      ["a recent study", "недавнее исследование", "A recent study looked at how teenagers use group chats."],
+      ["a survey", "опрос", "We sent out a survey to find out what readers wanted."],
+      ["non-verbal communication", "невербальное общение", "Facial expressions are an important part of non-verbal communication."],
+      ["use gestures", "использовать жесты", "She uses gestures to make her instructions clearer."],
+      ["invade someone’s personal space", "вторгаться в чьё-то личное пространство", "Standing too close can make people feel you’re invading their personal space."],
+      ["influence someone", "влиять на кого-то", "The people around us can influence how we speak."],
+      ["have an influence on someone", "оказывать влияние на кого-то", "Friends can have a strong influence on the choices we make."],
+      ["choose someone at random", "выбрать кого-то случайным образом", "The organiser chose someone at random to answer the question."],
+      ["a target audience", "целевая аудитория", "Teenagers are the target audience for this campaign."],
+      ["maintain good posture", "держать осанку", "It’s easier to maintain good posture when your chair is properly adjusted."],
+      ["assertive", "умеющий уверенно отстаивать свою позицию", "You can be assertive without raising your voice."],
+      ["communicate assertively", "высказываться уверенно и прямо", "She communicated assertively by stating exactly what she needed."],
+      ["confidence", "уверенность", "I gained confidence after giving a few presentations."],
+      ["a lack of confidence", "нехватка уверенности", "A lack of confidence kept him from speaking up at meetings."],
+      ["make an effort to do something", "приложить усилия, чтобы что-то сделать", "I made an effort to include everyone in the conversation."],
+      ["give away your emotions", "невольно выдать свои эмоции", "Her voice gave away her emotions even though she was smiling."],
+      ["a speech impediment", "нарушение речи", "He worked with a speech therapist to manage his speech impediment."],
+      ["be aware of something", "знать о чём-то, осознавать что-то", "I wasn’t aware of how loudly I was speaking."],
+      ["complain about something", "жаловаться на что-то", "Several people complained about the noise."],
+      ["a complaint", "жалоба, претензия", "She made a complaint about how the call was handled."],
+      ["burst into laughter", "расхохотаться", "We all burst into laughter when we realised what had happened."],
+      ["look puzzled and hurt", "выглядеть озадаченным и обиженным", "He looked puzzled and hurt when nobody replied."],
+      ["express an opinion", "высказать мнение", "Everyone had a chance to express an opinion."],
+      ["heartily agree", "полностью, от всей души соглашаться", "I heartily agree with your suggestion."],
+      ["be the life of the party", "быть душой компании", "She’s usually the life of the party."],
+      ["hold centre stage", "быть в центре внимания", "The lead singer held centre stage for most of the show."],
+      ["establish connections", "налаживать связи", "The event helped students establish connections with local employers."],
+      ["establish rapport", "установить взаимопонимание", "The interviewer began with a few easy questions to establish rapport."],
+      ["impart information", "передавать информацию", "Stories can impart information in a way people remember."],
+      ["exhibit knowledge and skills", "демонстрировать знания и умения", "The interview gave candidates a chance to exhibit their knowledge and skills."],
+      ["display similarities", "обнаруживать сходство", "The two accounts display similarities in the way they describe the event."],
+      ["display differences", "обнаруживать различия", "The recordings display differences in pronunciation."],
+      ["maintain status", "сохранять статус", "She wanted to maintain her status within the organisation."],
+      ["preserve independence", "сохранять независимость", "They wanted to preserve their independence while working with a larger company."],
+      ["place the emphasis on something", "делать акцент на чём-то", "The teacher placed the emphasis on clear pronunciation."],
+      ["get a word in edgeways", "вставить хоть слово", "Everyone was talking at once, and I couldn’t get a word in edgeways."],
+      ["hear something on the grapevine", "узнать что-то по слухам", "I heard on the grapevine that the café is closing."],
+      ["be on the same wavelength", "быть на одной волне", "We usually agree on how to handle these situations. We’re on the same wavelength."],
+      ["get straight to the point", "сразу перейти к сути", "We don’t have much time, so I’ll get straight to the point."],
+      ["have a quick word with someone", "коротко переговорить с кем-то", "Could I have a quick word with you before you leave?"],
+      ["Actions speak louder than words.", "Поступки говорят громче слов.", "He promised to help, but she actually showed up. Actions speak louder than words."],
+      ["Think before you speak.", "Сначала подумай, потом говори.", "Think before you speak, especially if you’re upset."],
+    ],
+  };
+  const katyaCommunicationCards = [
+    ["body language", "body language"],
+    ["make eye contact", "to make eye contact"],
+    ["judge someone by their appearance", "to judge (people by their appearance)"],
+    ["make a good first impression", "to make a good (bad) first impression"],
+    ["interrupt someone", "to interrupt"],
+  ];
+  const katyaWordKey = word => normWord(word.trim().replace(/&rsquo;|’/g, "'"))
+    .replace(/^be\s+/, '')
+    .replace(/\bsomebody\b/g, 'someone')
+    .replace(/[.!?]+$/, '');
+  const katyaCardKeys = word => word.split(/\s+\/\s+/).map(katyaWordKey);
+  katyaCommunicationCards.forEach(([requested, existing]) => {
+    const keys = [katyaWordKey(requested), katyaWordKey(existing)];
+    const card = katya.words.find(w => katyaCardKeys(w.word).some(key => keys.includes(key)));
+    if (card) card.lesson = 'Communication';
+  });
+
+  const disappointment = katya.words.find(w => katyaWordKey(w.word) === 'disappointed' && w.by === 'teacher');
+  const performanceExample = 'I was disappointed with my performance in the final.';
+  if (disappointment && !(disappointment.example || '').includes(performanceExample)) {
+    disappointment.example = [disappointment.example, performanceExample].filter(Boolean).join(' ');
+  }
+
+  const katyaTopicsByKey = new Map();
+  katya.words.forEach(card => {
+    katyaCardKeys(card.word).forEach(key => katyaTopicsByKey.set(key, card));
+  });
+  Object.entries(katyaTopicWords).forEach(([lesson, rows]) => {
+    rows.forEach(([word, translation, example]) => {
+      const keys = katyaCardKeys(word);
+      const existing = keys.map(key => katyaTopicsByKey.get(key)).find(Boolean);
+      if (existing) {
+        existing.lesson = lesson;
+        return;
+      }
+      const card = { id: uid(), word, translation, example, lesson, by: 'teacher' };
+      katya.words.push(card);
+      keys.forEach(key => katyaTopicsByKey.set(key, card));
+    });
+  });
+
   // Karina Kar asked for English definitions instead of Russian translations
   const karinaKar = data.students.find(s => s.name === 'Karina Kar');
   if (karinaKar) {
