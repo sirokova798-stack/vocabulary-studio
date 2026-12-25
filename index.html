@@ -10880,6 +10880,28 @@ const OCT9_WORDS = {
 (function seedDemo() {
   const data = db();
 
+  // Keep the original seed titles during initialization so existing cards retain their IDs.
+  const lessonRevisions = [
+    ["Milana","get offended","get offended / take offence at something","обидеться / обидеться на что-либо, воспринять как оскорбление","He got offended when I laughed at his suggestion. Don’t take offence at what I’m about to say."],
+    ["Milana","turn into","turn into something / turn something into something","превратиться во что-либо / превратить что-либо во что-либо","Our conversation turned into an argument. She turned her hobby into a successful business."],
+    ["Milana","to belong to someone","belong to someone / belong on something","belong to — принадлежать кому-либо (чьё?). Belong on — быть на своём месте, например на полке (где этому место?).","This book belongs to me. This book belongs on the shelf."],
+    ["Yuliya","proper","proper","правильный, надлежащий, полноценный, как положено. Сравни appropriate — уместный в конкретной ситуации.","I haven’t had a proper meal all day."],
+    ["Yuliya","appropriate","appropriate","уместный, подходящий для конкретной ситуации. Сравни proper — правильный, полноценный, как положено.","That joke wasn’t appropriate for a job interview."],
+    ["Vlad","easy","easy / very easy / super easy","лёгкий / очень легко / суперлегко, проще простого (разг.)","This exercise is easy. It’s very easy. It’s super easy!"],
+    ["Vlad","healthy","health / healthy","здоровье / здоровый, полезный для здоровья","Walking is good for your health. Vegetables are healthy."],
+    ["Vlad","I do my meal prep on Sundays.","meal prep / to do meal prep","приготовление еды заранее / готовить еду на несколько дней вперёд","I do my meal prep on Sundays so I don’t have to cook every evening."],
+  ];
+  function reviseLessonCards(restore) {
+    for (const [name, original, word, translation, example] of lessonRevisions) {
+      const student = data.students.find(s => s.name === name);
+      const card = student?.words?.find(w => w.by === 'teacher' && w.word === (restore ? word : original));
+      if (!card) continue;
+      if (restore) card.word = original;
+      else Object.assign(card, { word, translation, example });
+    }
+  }
+  reviseLessonCards(true);
+
   // One-off cleanup (Aug 2026): 'prevent from' was replaced by 'prevent'
   // (предотвращать). Seeding only ever adds missing words, so the old entry
   // has to be dropped explicitly or it lingers in every student's saved list.
@@ -11760,6 +11782,217 @@ const OCT9_WORDS = {
       missing.forEach(({ index }) => saved.add(keys[index]));
     });
   });
+
+  reviseLessonCards(false);
+  const winterLessons = [
+    ["Rustam", "Latest Lesson", [
+      ["to snitch on someone","стучать на кого-то, доносить (разг.)","He snitched on me to the teacher."],
+    ]],
+    ["Anastasia", "Latest Lesson", [
+      ["a severe illness","тяжёлое заболевание","She’s recovering from a severe illness."],
+      ["to walk around the whole island","обойти весь остров пешком","We walked all the way around the island in a day."],
+      ["to match something","сочетаться с чем-либо, соответствовать чему-либо","These shoes match my dress. They fit me perfectly, too."],
+      ["leisure / a leisure activity","досуг / занятие в свободное время","Reading is my favourite leisure activity."],
+      ["to add something to something / to add to something","добавить что-то к чему-то / усилить что-либо","Add some sugar to your tea. The lights added to the festive atmosphere."],
+      ["in advance","заранее","We booked our tickets in advance."],
+      ["currency exchange","обмен валюты","Is there a currency exchange office nearby?"],
+      ["a festive mood","праздничное настроение","The music put everyone in a festive mood."],
+      ["New Year’s Eve","канун Нового года, 31 декабря","What are you doing on New Year’s Eve?"],
+      ["a big bowl of Olivier salad","большая миска салата оливье","We made a big bowl of Olivier salad for the party."],
+      ["a desire to do something","желание что-либо сделать","She has a strong desire to travel."],
+      ["to give birth to a baby","родить ребёнка","She gave birth to a healthy baby last week."],
+      ["a shell / a shelf","ракушка, скорлупа, оболочка (shells) / полка (shelves)","I put the shells on the shelf.","/ʃel/ · /ʃelf/"],
+      ["to consider something / doing something","обдумывать что-то, рассматривать возможность что-либо сделать","I’m considering moving abroad."],
+    ]],
+    ["Anastasia", "IELTS Vocabulary", [
+      ["labour (BrE) / labor (AmE)","труд, рабочая сила, также роды","The industry relies on skilled labour."],
+      ["sufficient","достаточный","There is sufficient evidence to support this claim."],
+      ["to unveil the truth","раскрыть правду, приоткрыть завесу тайны (также reveal the truth, uncover the truth)","The documentary aims to unveil the truth behind the scandal."],
+      ["to pursue something","стремиться к чему-либо, добиваться цели, заниматься чем-либо","She moved abroad to pursue a career in research."],
+      ["to seek something (seek – sought – sought)","искать, стремиться получить что-либо","The researchers sought an explanation for the change."],
+      ["persuasive","убедительный","The author makes a persuasive argument."],
+      ["a merchant","торговец, купец","Local merchants traded silk and spices."],
+      ["newly found information / newly discovered information","недавно обнаруженная информация","The newly discovered information changed our understanding of the case."],
+      ["plenty of something","много чего-либо, более чем достаточно","We have plenty of time to check the results."],
+      ["to trust your gut","доверять своей интуиции, чутью","Sometimes you have to trust your gut."],
+      ["to neglect / neglected","пренебрегать, не уделять внимания / заброшенный, обделённый вниманием","They neglected the garden for years. Now it looks neglected."],
+      ["conscious / conscious of something","сознательный / осознающий что-либо","We made a conscious effort to waste less. We were conscious of the risks."],
+      ["to shut down","закрыть, прекратить работу, отключить или отключиться","The factory shut down last year."],
+      ["favourable (BrE) / favorable (AmE)","благоприятный, положительный","The weather conditions were favourable for farming."],
+      ["primarily","главным образом, прежде всего","The programme is aimed primarily at students."],
+      ["deliberately","намеренно, специально (синоним intentionally)","The researchers deliberately chose a small sample."],
+      ["out of thin air","из ниоткуда, словно из воздуха","Good ideas don’t just come to you out of thin air."],
+      ["to conduct something","проводить исследование, эксперимент, опрос","The team conducted a survey of 500 households."],
+      ["sloppy","небрежный, неряшливый, сделанный кое-как","Sloppy research can lead to misleading conclusions."],
+      ["moreover","более того, кроме того","The solution is inexpensive. Moreover, it requires very little maintenance."],
+    ]],
+    ["Katya", "Latest Lesson", [
+      ["an ultrasound scan","УЗИ, ультразвуковое исследование","She had an ultrasound scan yesterday."],
+      ["a debut","дебют, первое выступление (конечная t не произносится)","She made her stage debut at the age of ten.","BrE /ˈdeɪ.bjuː/ · AmE /deɪˈbjuː/"],
+      ["inexplicable","необъяснимый","For some inexplicable reason, the lights went out."],
+      ["to discuss something","обсуждать что-либо (без about)","We need to discuss the results."],
+    ]],
+    ["Katya", "Christmas", [
+      ["to be in the Christmas spirit / to be in a Christmassy mood","быть в рождественском настроении","I’m in a Christmassy mood. Let’s decorate the tree!"],
+      ["an artificial Christmas tree","искусственная ёлка","We bought an artificial Christmas tree this year."],
+      ["a bauble","ёлочный шарик","I hung a red bauble on the tree."],
+      ["a Christmas decoration","рождественское украшение","We made Christmas decorations out of paper."],
+      ["a merry-go-round / a carousel","карусель","The children went on the merry-go-round."],
+      ["a Christmas market","рождественская ярмарка","We bought gifts at the Christmas market."],
+      ["a wreath","венок","There’s a wreath on the front door."],
+      ["a garland","декоративная гирлянда","We hung a garland of pine branches above the fireplace."],
+      ["fairy lights","электрическая гирлянда с маленькими огоньками","We put fairy lights around the window."],
+      ["a bow","бант, бантик (сравни to bow /baʊ/ — кланяться)","She tied the ribbon in a bow.","BrE /bəʊ/ · AmE /boʊ/"],
+      ["wrapping paper","упаковочная бумага","We’ve run out of wrapping paper."],
+      ["pastry / a pastry","тесто для выпечки / отдельное изделие из теста, например слойка","Roll out the pastry. I had a pastry with my coffee."],
+      ["hollow","полый, пустой внутри","The chocolate Santa was hollow."],
+      ["a filling / stuffing","начинка для выпечки, конфет / начинка для фарширования, например индейки","The pastries have a cherry filling. We made stuffing for the turkey."],
+      ["to lay the table / to set the table","накрывать на стол","Could you lay the table for dinner?"],
+      ["an oven","духовка","Preheat the oven to 180°C."],
+      ["to set a timer","установить таймер","Set a timer for ten minutes."],
+      ["a biscuit (BrE) / a cookie (AmE)","печенье","Would you like a biscuit with your tea?"],
+      ["to slice something","нарезать что-либо ломтиками","Slice the bread while I make the soup."],
+      ["a doorbell","дверной звонок","I pressed the doorbell and waited."],
+      ["Someone’s ringing the doorbell!","Кто-то звонит в дверь! Также The doorbell’s ringing! — В дверь звонят! Someone’s at the door! — Кто-то у двери!","Someone’s ringing the doorbell! Can you get it?"],
+      ["a rug","коврик, небольшой ковёр","There’s a soft rug beside the bed."],
+      ["a windowsill","подоконник","The cat is sleeping on the windowsill."],
+      ["a throw","плед, декоративное покрывало","There’s a cosy knitted throw on the sofa."],
+      ["to expect something / someone","ожидать чего-либо или кого-либо","We’re expecting guests tonight."],
+      ["to respond to something","отвечать на что-то, реагировать на что-то","She responded to my message straight away."],
+      ["attendance","посещаемость, присутствие","The teacher checks attendance every morning."],
+      ["on time / in time","on time — вовремя по расписанию, без опоздания. In time — достаточно рано, чтобы успеть. Just in time — в последний момент.","The train arrived on time. We got there in time to catch it."],
+    ]],
+    ["Lyosha", "Latest Lesson", [
+      ["to decorate","украшать","Let’s decorate the Christmas tree."],
+      ["to go back","возвращаться, идти обратно (come back — вернуться сюда)","I have to go back to school. When will you come back here?"],
+      ["to play cards / to play Durak / to play the fool","играть в карты / играть в дурака (карточную игру) / валять дурака, дурачиться","We played Durak last night. Stop playing the fool! It’s your turn to deal the cards."],
+      ["a board game / board games","настольная игра / настольные игры","We often play board games on Sundays."],
+      ["to break down (broke down – broken down)","сломаться, выйти из строя (о машине, технике)","My car broke down yesterday. It keeps breaking down."],
+      ["ice skating","катание на коньках","I love ice skating."],
+      ["to ice skate / to go ice skating","кататься на коньках / пойти кататься на коньках","Can you ice skate? Let’s go ice skating!"],
+      ["electricity","электричество","We use electricity to heat the house."],
+      ["a deck of cards","колода карт","Do you have a deck of cards?"],
+      ["to shuffle the cards","тасовать карты","Shuffle the cards before we start."],
+      ["to deal the cards","раздавать карты","It’s your turn to deal the cards."],
+      ["It’s your turn.","Твой ход. Твоя очередь.","I’ve moved my piece. It’s your turn."],
+      ["to cheat","жульничать","Don’t look at my cards. That’s cheating!"],
+      ["to win (win – won – won)","выигрывать","I won the first game."],
+      ["to lose (lose – lost – lost)","проигрывать","We lost the game."],
+      ["an ice rink","каток","There’s an ice rink in the park."],
+      ["a pair of ice skates","пара коньков","I need a new pair of ice skates."],
+      ["to lose your balance","потерять равновесие","I lost my balance on the ice."],
+      ["to fall over","упасть","Be careful! You might fall over."],
+      ["a power cut","отключение электричества","We had a power cut last night."],
+      ["The power went out.","Отключили электричество. Пропал свет.","The power went out while we were cooking."],
+      ["to fix a car","починить машину","Can you help me fix my car?"],
+      ["to run out of petrol","остаться без бензина","We ran out of petrol on the way home."],
+    ]],
+    ["Alexei", "Latest Lesson", [
+      ["a screen adaptation","экранизация","Have you seen the screen adaptation of this novel?"],
+      ["to drown","тонуть, утонуть","He nearly drowned in the river."],
+      ["refusal","отказ","Her refusal to help surprised us."],
+      ["a child / children","ребёнок / дети","One child is reading and two children are playing."],
+      ["to get desperate","приходить в отчаяние","I was getting desperate because I couldn’t find a job."],
+    ]],
+    ["Carolina", "Latest Lesson", [
+      ["an announcement","объявление, публичное сообщение","The teacher made an announcement after class."],
+      ["to get sucked into watching videos","залипнуть в просмотр видео (разг.)","I got sucked into watching short videos and lost track of time."],
+      ["the onset of something","начало, наступление чего-либо, часто неприятного","The onset of winter brought heavy snow."],
+    ]],
+    ["Trofim", "Latest Lesson", [
+      ["Kudos to you!","Респект тебе! Молодец!","Kudos to you for finishing the race!"],
+      ["to track your progress","отслеживать свой прогресс","Keep a diary to track your progress."],
+      ["to do some rough calculations","сделать приблизительные расчёты","I did some rough calculations to see how much the trip would cost."],
+      ["to make the arrangements","всё организовать, сделать необходимые приготовления","I’ll make the arrangements for our trip."],
+      ["in a fit of rage","в порыве ярости","In a fit of rage, he threw his phone against the wall."],
+      ["a manhole / a manhole cover","канализационный люк / крышка люка","He nearly fell into an open manhole. The manhole cover was missing."],
+    ]],
+    ["Anastasia Lyon", "Latest Lesson", [
+      ["to isolate","изолировать, отделять","The researchers managed to isolate the cause of the problem."],
+      ["to combine","сочетать, объединять, совмещать","It can be difficult to combine work and study."],
+    ]],
+    ["Yuliya", "Latest Lesson", [
+      ["a takeaway / food to take away","еда навынос (BrE)","Shall we get a takeaway? Is that to eat in or take away?"],
+    ]],
+    ["Vlad", "Latest Lesson", [
+      ["to go boxing","ходить на бокс","I go boxing twice a week."],
+      ["to explain something to someone","объяснять что-либо кому-либо","Can you explain it to me?"],
+      ["delivery / to order food for delivery","доставка / заказать еду с доставкой","Let’s order pizza for delivery. How much is delivery?"],
+      ["to talk on the phone","разговаривать по телефону","We talk on the phone every day."],
+      ["watch / see / look at","watch — наблюдать за действием, смотреть какое-то время. See — видеть, замечать. Look at — направить взгляд на что-то.","I watch TV every evening. I can see a Christmas tree. Look at that tree!"],
+      ["a Christmas tree","рождественская ёлка","We have a big Christmas tree at home."],
+      ["a cup of tea","чашка чая","Would you like a cup of tea?"],
+      ["originally","изначально, первоначально, родом","I’m originally from Moscow. Originally, I wanted to be a doctor."],
+      ["busy","занятый, оживлённый","I’m busy right now. It’s very busy in the city centre."],
+      ["in the city centre","в центре города","I work in the city centre."],
+    ]],
+    ["Milana", "Latest Lesson", [
+      ["a pass/fail test","зачёт без оценки (pass — зачтено, fail — не зачтено)","I’ve got a pass/fail test tomorrow."],
+      ["to defend a project","защищать проект","We have to defend our project in front of a panel."],
+      ["to meet the requirements","соответствовать требованиям","Does your project meet all the requirements?"],
+      ["fancy cutlery","изысканные, красивые столовые приборы","We only use the fancy cutlery on special occasions."],
+      ["to melt","таять, плавиться, растапливать","The ice melted. Melt the butter in a pan."],
+      ["to scratch","царапать, поцарапать","My cat scratched me."],
+      ["geometry","геометрия","We learnt about triangles in geometry class."],
+      ["a castle","замок","We visited an old castle on a hill."],
+      ["loyal to someone","верный, преданный кому-либо","She’s always been loyal to her friends."],
+      ["to betray someone","предать кого-либо","I trusted him, but he betrayed me."],
+      ["compatible / compatibility","совместимый / совместимость","We’re very different, but we’re compatible. Shared values can be a sign of compatibility."],
+      ["adventurous / unadventurous","любящий приключения, готовый пробовать новое / не склонный к приключениям","I’m adventurous when it comes to food, but my brother is quite unadventurous."],
+      ["prominent","выдающийся, заметный, известный","She’s a prominent figure in the art world."],
+      ["amusing","забавный, смешной","He told us an amusing story."],
+      ["clever","умный, сообразительный","That’s a clever way to solve the problem."],
+      ["to steal the spotlight","перетянуть всё внимание на себя, затмить остальных","The little dog stole the spotlight at the wedding."],
+      ["to feel insulted","чувствовать себя оскорблённым","I felt insulted when they laughed at my idea."],
+      ["to talk things through","всё подробно обсудить, проговорить проблему","Let’s sit down and talk things through."],
+      ["to bring out the best in each other","раскрывать друг в друге лучшие качества","They make a great team because they bring out the best in each other."],
+      ["to hit it off with someone","сразу поладить, быстро найти общий язык","I hit it off with my new flatmate straight away."],
+      ["to meet each other halfway","пойти друг другу навстречу, найти компромисс","We both need to meet each other halfway."],
+      ["to be on the same wavelength","быть на одной волне","We have the same sense of humour. We’re on the same wavelength."],
+      ["to take something personally","принимать что-либо на свой счёт","Try not to take it personally."],
+      ["to open up to someone","открыться кому-либо, довериться","It takes me a while to open up to new people."],
+      ["to get on someone’s nerves","действовать кому-либо на нервы","You’re really getting on my nerves!"],
+      ["Opposites attract.","Противоположности притягиваются.","He loves crowds and she prefers quiet evenings. I guess opposites attract!"],
+      ["to have a lot in common","иметь много общего","We have a lot in common, especially our taste in music."],
+      ["to clash with someone","конфликтовать с кем-либо, не сходиться характерами","I often clash with my brother over money."],
+      ["to be a good match","хорошо подходить друг другу","They’re a good match. They make a great couple."],
+      ["slightly","слегка, немного","I felt slightly insulted by his comment."],
+      ["to weigh the pros and cons","взвесить все за и против","Let’s weigh the pros and cons before we decide."],
+      ["to do something for fun","делать что-либо ради удовольствия","I paint for fun."],
+      ["a consequence","последствие, следствие","One consequence of moving abroad was that I saw my friends less often."],
+      ["to see through someone","видеть кого-либо насквозь, распознавать истинные намерения","I can see right through you."],
+      ["to be convinced that…","быть убеждённым, уверенным в том, что…","I’m convinced that we made the right choice."],
+      ["to be misunderstood","быть неправильно понятым","I hate being misunderstood."],
+      ["evidence","доказательства, свидетельства (неисчисляемое). A piece of evidence — одно доказательство.","We found some evidence to support our theory."],
+      ["intentions","намерения","I misunderstood his intentions."],
+      ["to have access to something","иметь доступ к чему-либо","Only students have access to this library."],
+      ["to tend to do something","иметь склонность к чему-либо, обычно что-то делать","I tend to overthink things when I’m tired."],
+      ["to capture","запечатлеть, уловить, передать","This photo captures the moment perfectly. The film captures the atmosphere of the city."],
+      ["to be reluctant to do something","не гореть желанием что-либо делать","She was reluctant to talk about her feelings."],
+      ["to judge someone","судить о ком-либо, осуждать","Don’t judge people by their appearance."],
+      ["to attach importance to something","придавать значение чему-либо","I attach great importance to honesty."],
+      ["inconsiderate","невнимательный к другим, не считающийся с чужими чувствами","It was inconsiderate of him to play loud music so late."],
+      ["to consider an alternative explanation","рассмотреть другое возможное объяснение","Before you judge her, consider an alternative explanation."],
+      ["certainty","уверенность, определённость","I can’t say with certainty what happened."],
+      ["to exaggerate","преувеличивать","He tends to exaggerate when he tells stories."],
+      ["exhausting","изматывающий, утомительный","Moving house was exhausting."],
+      ["to explain oneself","объясниться, объяснить свои слова или поступки","Just give me a chance to explain myself."],
+      ["particular","конкретный, определённый, особый","Is there any particular reason why you’re asking?"],
+      ["to allow someone to do something","позволять кому-либо что-либо делать (allow someone to do, be allowed to do, allow doing)","My parents allow me to go out. I’m allowed to go out. They don’t allow smoking here."],
+      ["to pick your nose","ковыряться в носу","Stop picking your nose!"],
+    ]],
+  ];
+  for (const [name, lesson, cards] of winterLessons) {
+    const student = data.students.find(s => s.name === name);
+    if (!student) continue;
+    const saved = new Set(student.words.map(w => lessonWordKey(w.word)));
+    for (const [word, translation, example, ipa = ''] of cards) {
+      const key = lessonWordKey(word);
+      if (saved.has(key)) continue;
+      student.words.push({ id: uid(), word, translation, example, ipa, lesson, by: 'teacher' });
+      saved.add(key);
+    }
+  }
 
   // Karina Kar asked for English definitions instead of Russian translations
   const karinaKar = data.students.find(s => s.name === 'Karina Kar');
